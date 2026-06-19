@@ -1,0 +1,9 @@
+{
+  "name": "get-analysis",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Returns a single analysis result by analysisId for the authenticated user",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.0.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "list-analyses",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Returns all analyses for the authenticated user, newest first",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.0.0"
+  }
+}

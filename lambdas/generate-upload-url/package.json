@@ -1,0 +1,11 @@
+{
+  "name": "generate-upload-url",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Returns a pre-signed S3 URL for direct browser-to-S3 PDF upload",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/client-s3": "^3.0.0",
+    "@aws-sdk/s3-request-presigner": "^3.0.0"
+  }
+}

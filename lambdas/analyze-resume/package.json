@@ -1,0 +1,14 @@
+{
+  "name": "analyze-resume",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "S3-triggered Lambda: Textract → Bedrock (Claude Haiku) → DynamoDB → SES",
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.0.0",
+    "@aws-sdk/client-cognito-identity-provider": "^3.0.0",
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/client-s3": "^3.0.0",
+    "@aws-sdk/client-ses": "^3.0.0",
+    "pdf-parse": "^1.1.1"
+  }
+}
